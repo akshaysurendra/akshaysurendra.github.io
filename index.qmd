@@ -1,0 +1,48 @@
+---
+title: "Akshay Surendra"
+image: images/as_profile.jpg
+about:
+  template: trestles
+  links:
+      - icon: github
+        text: GitHub
+        href: https://github.com/akshaysurendra/
+      - icon: linkedin
+        text: LinkedIn
+        href: https://www.linkedin.com/in/asurendra/
+      - text: Email
+        url: "mailto:akshaysurendra1@gmail.com"
+---
+
+::: {.column-page}
+
+Scientist and aspiring practitioner. I am curious about natural history, plants, birds, and forest use by humans. I'm sceptical about novelty, and convinced that the greatest impact can come from helping others who do impactful work, rather than doing it yourself.
+
+*I start as Principal Scientist and Faculty at the [Centre for Wildlife Studies](https://cwsindia.org/) in January 2027*
+
+## Highlights of 2026
+
+  - **2026** saw the publication of three big pieces of work: two from my PhD on species coexistence and plant competition in Sri Lanka, [*Plant and Soil*](https://drive.google.com/file/d/1Wi0AjYhA1XlmMkKdFisrvc424McwYxYq/view?usp=drive_link) and [*Journal of Vegetation Science*](https://drive.google.com/file/d/1uPF2LHTeyxP1Nj5dlMkIT5eYmMGjMd_g/view?usp=drive_link), and another from my work on bird communities in the Anamalai Hills [*Ornithological Applications*](https://drive.google.com/file/d/1B11Ze20Vg3GQ_Urw52M79L2H7AoC2BJA/view). 
+
+  - **August to December 2026**: I taught two courses at [Ashoka University as a Visiting Professor in the Environmental Studies Department](https://www.ashoka.edu.in/profile/akshay-surendra/). For more details, check out the *Teaching* tab. I didn't think teaching *enthu* undergrads could get more rewarding, but it was even better than last time!
+  
+  - **November 2026**: I taught slideshows, spreadsheets, and LLM use to 10 fellows of the [Coexistence Consortium](https://www.coexistenceconsortium.com/fellowship), *in Hindi!*  It was a lot of fun, and students seemed to find it useful (thanks to my mum for forcing me to take Hindi as a 2nd language in 5th standard)
+  
+  - **October 2026**: I led a [workshop](https://www.sccs-bng.org/workshop.html) at SCCS (Students' Conference on Conservation Science), Bangalore, on making meaning in conservation science through statistical thinking and R programming. I was less prepared than I'd hoped, but students seemed to have found it useful.
+ 
+ - **September 2026**: I co-taught a module on vegetation sampling for probationers of the Indian Forest Service at the Indira Gandhi National Forest Training Academy. There's no better reminder of the chasm between modern ecology and ancient forestry than a visit to this academy :(
+  
+  - **July--August 2026**: I worked with the inimitable Samira Agnihotri to co-edit the [2nd special issue of Zoo's Print honouring everyone's mentor, Ajith Kumar](https://zoosprint.org/index.php/zp/issue/view/800). Every minute spent on this work was wholesome, and we're very proud of the final product.
+  
+  - **March--August 2026**: I worked with scientists at the [Nature Conservation Foundation](https://www.ncf-india.org/) to make 35+ datasets of biodiversity observations from the organisation public. These include over 1 million observations (120,000+ unique ones) of biodiversity: everything from coral to elephants, and plants to butterflies. These data were uploaded to the [Global Biodiversity Information Facility (GBIF)](https://www.gbif.org/publisher/038a1133-81e2-42e8-a4dd-b5ac246eb082) and [Zenodo](https://zenodo.org/communities/ncfindia/records). In addition, I taught some R programming, scientific writing, and paper reading to researchers at the Valparai field station. So much love from mentors Sridhar (TR Shankar Raman) and Divya (Mudappa), and colleagues at Valparai, *yappao*
+
+## *Meh*-lights of 2026
+
+  - In early 2026, I reached the interview stage of the Inlaks Social Engagement fellowship but I didn't make it. I was hoping to use the fellowship support to produce a podcast, a *desi* version of *This American Life*. I haven't given up hope yet!
+  
+  - In early 2026, I applied for a post-doctoral position at the Indian Institute for Human Settlements but chose to withdraw my application.
+  
+  - In mid 2026, I applied for a faculty position at Azim Premji University. I didn't make the final cut, because they needed someone well versed in social science and mammal conservation. I learnt that moving from basic ecology to conservation science needs more excitation energy than the other way around - thankfully, I'm still full of *yenthuziazm*
+  
+  - In January and February 2026, I took a bit of a break from paid work to play around with some datasets; those projects lay on the backburner. They may see the light of day in 2027 or 2028 (or not).
+

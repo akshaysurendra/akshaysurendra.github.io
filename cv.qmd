@@ -1,0 +1,9 @@
+---
+title: "cv"
+format: html
+resources:
+  - AkshaySurendra_CV-Dec2026.pdf
+---
+
+*updated in December 2026*
+{{< pdf AkshaySurendra_CV-Dec2026.pdf width=100% height=600px >}}
