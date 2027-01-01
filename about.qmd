@@ -1,0 +1,94 @@
+---
+title: "About"
+---
+
+Hello, I'm Akshay Surendra, a fellow human. I've had the good fortune of living and working in cool places around this planet but I keep coming back to North Bangalore, the place where I was born and raised.
+
+Someone told me that every 8 years, life rejigs itself; I'm on my fourth rejig. Here are the cliffnotes of the four phases, if you're interested:
+
+::: {.callout-note collapse="true" appearance="minimal" icon="false"}
+## Phase 4: 2022 to present
+
+-   In the end of 2025, I spent four days at Pachmarhi, mentoring PhD students on projects at the Indica Winter School. Nothing like warm sweaters, woolly *Anogeissus sericea*, and working with junior colleagues to think critically about the natural world!
+
+-   The second half of 2025 was a transformational time at Ashoka University. Teaching Master's students gave me joy, but teaching undergraduates gave me joy *and meaning*. I worked much harded than I should have, and I felt very burnt out at the end of it, but it was truly transformational in hindsight!
+
+-   In mid 2025, I joined The Habitats Trust as an Impact Consultant (part-time). I made some useful contributions but didn't fit well within the organisation; I also landed an opportunity to teach at Ashoka University and I took it.
+
+-   I spent the first half of 2025 turning thesis chapters into manuscripts and I attended my graduation ceremony at Yale (mixed feelings!)
+
+![](images/as_graduation.jpeg)
+
+-   In mid 2024, I returned to India for good, having submitted my PhD. I worked with my mentor Jayashree Ratnam to support student learning at my alma mater, the MSc programme in wildlife biology and conservation at the National Centre for Biological Sciences. I had a whale of a time, co-teaching R programming, TAing a scientific writing course, sending bi-monthly missives, and providing all-round support
+
+![](images/ncbs2024_groupphoto.jpeg)
+
+-   2023 and early 2024: I decided to stop feeling like an imposter (engineer in ecologist's clothing) by (1) taking a course in tropical botany at Yale, and (2) picking botany/forestry for the Mains exam of the Indian Forest Service. I enjoyed (1) just as much as I hated (2), but I'm glad for both!
+
+![](images/costarica.png)
+
+-   I spent the end of 2022 collecting all my PhD data (harvesting saplings from two experiments), and bidding a hasty goodbye to Sri Lanka and the people I care about; I would only return 4 years later.
+
+![](images/psfharvest.jpg)
+
+![](images/sinharaja_grouphoto.jpg)
+
+-   In late 2022, I was diagnosed with (RR) Multiple Sclerosis. Nothing changed (EDSS=1, as of 2027), yet everything changed. I've tried to **live an examined life** since, and it's been ridiculously easy because of all the love and support I've received from mentors, friends, and family along the way. My only regret was that I dropped a creative writing class the semester I was diagnosed!
+
+![](images/brainscan.png)
+
+-   In early 2022, as Sri Lanka was going through an economic crisis and was out of milk formula and anti-venom, I was studying mycorrhizae-mediated stabilization leading to species coexistence in tropical tree seedlings in mixed dipterocarp forests. The dissonance was so strong that I was forced to pause. I've since practiced **pausing with intent**.
+
+:::
+
+::: {.callout-note collapse="true" appearance="minimal" icon="false"}
+## Phase 3: 2014 to 2021
+
+-   I co-taught R programming online, thanks to mentor Anand Osuri, for students at my alma mater at NCBS, Bangalore. The second half of 2020 was so much better because of this!
+
+![](images/R-programming-screenshot.png)
+
+-   After a glorious month in Panama sampling seedlings with my advisor Liza (Comita), I was holed up at home for a strange COVID year.
+
+-   I spent the second half of 2019 spliced in space and time, wearing torn field clothes for familiarity, far too thin for North American Fall.
+
+-   I spent the winter of 2018 and the summer of 2019 watching birds in Valparai, and constantly being inspired by Sridhar (TR Shankar Raman) and Divya (Mudappa). I also saw a tiger on foot and in fading light, above 2000m ASL. It was walking through the tall grass on the opposite hill and roaring as it walked.
+
+![](images/grasshills.jpg)
+
+-   Eight months in the Andaman Islands were something else only.
+
+![](images/andaman.jpg)
+
+-   The MSc in wildlife biology was ~18 months at NCBS spent talking and learning about nature all day and night and drinking endless cups of coffee.
+
+![](images/ncbs.jpg)
+
+-   I spent the first half of 2015 confused, doing a fellowship I didn't enjoy. My friend Ankit convinced me I should write the exam for the MSc programme in wildlife biology, even though I felt science was an indulgence and not what I really wanted to do (conservation).
+
+-   from mid 2014 to mid 2015, I worked with Krithi Karanth at the Centre for Wildlife Studies for my thesis project. I'm ever grateful to Prof Radhika Vatsan for letting me veer off into wildlife, and to all the wonderful people who mentored me at CWS without even realising it.
+
+:::
+
+::: {.callout-note collapse="true" appearance="minimal" icon="false"}
+## Phase 2: 2006 to 2013
+
+-   from 2010 to 2013, was I enrolled in an undergraduate degree in engineering and physics at BITS-Pilani Goa, not because I loved those subjects but because I was good at them in school. I did poorly in college but I spent that time cultivating my freedom and my sense of self.
+
+![](images/bitsgoa_image.jpg)
+-   I spent my tweens and teens planting and watering trees near my house. Here's some Google Earth Imagery that shows some of the \~27 trees (still-standing) planted and watered by yours truly.
+
+![](images/before_coffeeboardtrees.png)
+
+![](images/after_coffeeboardtrees.png)
+-   Through middle and high school, I did everything nature-related that I could possibly do. My proudest moment was coming 2nd in an All-India Eureka Forbes Environment Quiz in 2007 (I was on TV - Zee TV at 8am when nobody was watching)
+
+:::
+
+::: {.callout-note collapse="true" appearance="minimal" icon="false"}
+## Phase 1: 1998 to 2005
+
+-   One of my earliest memories (~1998) was watching dholes chase spotted deer from the *Gangotri Guest house* in Nagarahole, then waking my father to tell him that I saw 'foxes' chasing deer.
+
+![](images/dhole.jpg)
+:::

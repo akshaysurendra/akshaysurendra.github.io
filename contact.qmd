@@ -1,0 +1,6 @@
+---
+title: "contact"
+format: html
+---
+
+Always happy to chat! Write to me on [akshaysurendra1\@gmail.com](akshaysurendra1@gmail.com)
