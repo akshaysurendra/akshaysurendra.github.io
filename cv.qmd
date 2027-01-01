@@ -10,6 +10,6 @@ resources:
 
 ```{=html}
 <object data="docs/AkshaySurendra_CV-Dec2026.pdf" type="application/pdf" width="100%" height="700px">
-  <p>Preview unavailable in this browser. <a href="docs/report.pdf">Download the PDF</a>.</p>
+  <p>Preview unavailable in this browser. <a href="docs/AkshaySurendra_CV-Dec2026.pdf">Download the PDF</a>.</p>
 </object>
 ```
