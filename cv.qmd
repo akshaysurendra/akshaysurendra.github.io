@@ -6,4 +6,10 @@ resources:
 ---
 
 *updated in December 2026*
-<embed title="My CV" src="https://drive.google.com/file/d/1FGCiq7RuoB3kOM6kpMZnruz365L-5J5-/view?usp=sharing" width="100%" height="480" />
+<embed title="My CV" src="" width="100%" height="480" />
+
+```{=html}
+<object data="docs/AkshaySurendra_CV-Dec2026.pdf" type="application/pdf" width="100%" height="700px">
+  <p>Preview unavailable in this browser. <a href="docs/report.pdf">Download the PDF</a>.</p>
+</object>
+```
