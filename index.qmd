@@ -1,6 +1,8 @@
 ---
 title: "Akshay Surendra"
 image: images/as_profile.jpg
+resources:
+  - AkshaySurendra_CV-Dec2026.pdf
 about:
   template: trestles
   links:
