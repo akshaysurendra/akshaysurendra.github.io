@@ -4,3 +4,1384 @@ title: "Teaching"
 
 I enjoy teaching. 
 
+---
+title: "Teaching feedback"
+---
+
+## Wrangle and Visualise Data in R (ES-2296/PSY-3050), Ashoka University, 2026
+
+Visiting Professor, Ashoka University, India, Aug-Dec 2026
+
+| Question | Mean score (out of 5) | Respondents |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Overall mean score | 4.91 | 36 |
+| The instructor clearly articulated objectives for the course. | 4.89 | 36 |
+| The instructor explained concepts clearly. | 4.89 | 36 |
+| The course engaged and challenged students intellectually. | 4.92 | 36 |
+| The instructor emphasized critical thinking. | 4.92 | 36 |
+| The instructor explained clearly how the students would be evaluated. | 4.89 | 36 |
+| The instructor designed and used fair grading procedures. | 4.92 | 36 |
+| The instructor demonstrated concern about whether students were learning. | 4.92 | 36 |
+| The instructor was available for consultation outside class. | 4.92 | 36 |
+| The instructor gave useful feedback on assignments. | 4.94 | 36 |
+| The course content met the objectives set out in the syllabus. | 4.92 | 36 |
+| Overall, your subjective assessment of the course was that it was | 4.89 | 36 |
+| Overall, your subjective assessment of the instructor was | 4.92 | 36 |
+
+### What stood out for you in the instructor and in the course?
+
+*"The instructor was very proactive and helpful in any way an instructor can be to students"*
+
+*"The course was very well organised and delivered on the objectives it set out."*
+
+*"the entire course was structured to make coding seem less intimidating; all quizzes, worksheets and projects were aimed at making us practice more; definitely liked that the pace of the class was adjusted to our requirement."*
+
+*"Prof was really approachable and made it easy to tackle R as a beginner"*
+
+*"The overall way of teaching is really good! Would like to take more classes by him"*
+
+*"no"*
+
+*"The amount of effort put into making sure everyone in the class was both engaged in the content as well as actually able to follow through each class"*
+
+*"Good"*
+
+*"Professor's engagement and availability and ability to break down ideas made this course very enjoyable and rewarding"*
+
+*"My favourite professor. So wonderful, so welcoming, and so helpful. Will miss you prof!!"*
+
+*"Individualised help and approachability of the professor was really refreshing."*
+
+*"This was one of the best courses I've taken in a while, and I genuinely feel like I'm walking away with something valuable. The professor was incredibly kind and approachable, and his classes were always fun. He kept everyone engaged throughout, and his teaching style made even difficult material enjoyable to learn. The pace of the course pushed me, but in a way that felt rewarding rather than overwhelming."*
+
+*"He’s super cool and funny and smart hehe"*
+
+*"Professor is the most hands-on instructor i have had and the fact he was able to do it with such a huge class is commendable. He is really approachable and sweet. Always ready to explain and help!"*
+
+*"Extremely concerned with students' learning outcomes in a genuine manner and gave time and attention to make sure we got the most out of the course. Went above and beyond to make lectures instructionally sound and at the same time extremely fun and engaging. Gave multiple opportunities to apply our learnings and improve consistently. One of the best courses I've taken at Ashoka."*
+
+*"very enthusiastic"*
+
+*"Great professor, taught well, and really cared about whether students were learning. He was very understanding and accommodating. After this course I feel more confident about code and learning code on my own in the future."*
+
+*"I think the class conducted very well. each concept explained well, and the pace was perfect"*
+
+*"best course ive ever had. he's such an amazing guy! super sweet and accomodating. made me feel extremely comfortable. I LOVED THIS COURSE WITH ALL MY HEART. DIDNT WANT TO MISS A SINGLE CLASS"*
+
+*"genuinely one of the best instructors ive ever had, made it so digestible to understand concepts"*
+
+*"so knowledgeable, so smart, so kind, so interested in learning and teaching, so supportive"*
+
+*"Well-structured course with clear explanations and helpful sessions."*
+
+*"great prof, great course, great structure, much recommended."*
+
+*"How concerned he was about making sure all students were learning!"*
+
+*"Thorough explanations and practical work"*
+
+*"everything"*
+
+*"Jokes"*
+
+*"Very flexible professor who listened to the class and what students actually needed"*
+
+*"availability"*
+
+*"The effort from the instructor to adapt the course to student's needs"*
+
+### In what way do you think the course could be improved?
+
+*"Have more compulsory lab sessions where students learn and practice worksheets"*
+
+*"While the slow pace of the course made the topic more approachable, I would have liked to cover some more ground."*
+
+*"genuinely the course was better than what I would have expected!!"*
+
+*"Please give us quiz grades quicker"*
+
+*"no"*
+
+*"its kinda perfect"*
+
+*"Good"*
+
+*"None it’s pmerfect"*
+
+*"I only think that the final project could do with some more structure."*
+
+*"It felt like the course had a lot of work which felt almost unmanageable."*
+
+*"amazing course"*
+
+*"NOTHING I LOVED IT"*
+
+*"wokrsheets could have more weightage"*
+
+*"Well-structured course with clear explanations and helpful sessions."*
+
+*"maybe quizes could be a bit less but i understnad its a good way of practise."*
+
+*"Not sure to be honest. Maybe the standard for the project can be increased? As in, a more rigorous project perhaps?"*
+
+*"more domain-specific focus given that this is a course cross-listed with psychology."*
+
+*"no comments. perfection"*
+
+*"More jokes"*
+
+*"Nothing its perfect"*
+
+*"It could be improved by being a bit slower for first few classes; worksheet length should be reduced"*
+
+### Which course materials and/or assignments did you find most useful and which ones did you find least useful?
+
+*"The external resources refered to in the class were really effective."*
+
+*"I found having regular quizzes in class worked out very well because it incentivised attending every class, practically tested your learning and covered a huge portion of the grading rubric without any extra effort."*
+
+*"the worksheets helped spend time practicing so they were quite helpful; the project was important for overall relevance of the subject as well"*
+
+*"The worksheet were the most helpful. I made learning fun and seem easy."*
+
+*"no"*
+
+*"end of class quizzes were the best and really builr mt confidence"*
+
+*"Good"*
+
+*"Everything!! I know the weekly quizzes felt a lot at the start but I don't think I'd have learned any other way."*
+
+*"The quizzes in every class were the most useful part of the course. They kept me consistently on top of the material, and I ended up learning far more because of them."*
+
+*"All assignments were useful, I quit3 enjoyed the swirl practice quiz"*
+
+*"the worksheets were long but quite helpful, the Labs as well."*
+
+*"Practice worksheets and quizzes were great to force us to consistently practice."*
+
+*"the quizzes and worksheets"*
+
+*"The lab worksheets were very helpful in understanding concepts. The quizzes were stressful."*
+
+*"everything"*
+
+*"everything! such a well designed course"*
+
+*"in class quizzes"*
+
+*"everything useful"*
+
+*"Well-structured course with clear explanations and helpful sessions."*
+
+*"practise problems, and worksheets"*
+
+*"Found practice labs and worksheets useful."*
+
+*"The quizzes were very helpful. The worksheets should count for a greater part of the grade."*
+
+*"all of them"*
+
+*"Classroom"*
+
+*"The worksheets were laborous but worth it because it allowed us to get in-depth with the program on our own"*
+
+*"Most useful - worksheet"*
+
+### After attending the course, my interest in the subject has
+
+| Response | Respondents | Percent |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Increased significantly | 26 | 72.2% |
+| Increased | 8 | 22.2% |
+| Remained the same | 2 | 5.6% |
+
+### What, if anything, do you count as an achievement for you in this course?
+
+*"Being able to do some projects independently"*
+
+*"Finding coding approachable and being able to keep up with the classes."*
+
+*"Was hesitant about the course because of preconceived notions about coding :( however, prof was so supporting and encouraging that it was easier to get through even the difficult parts of it. the projects also introduced new ways of doing a sort-of research project."*
+
+*"Getting to know how exactly R works. The syntax now don't feel some random words but make sense"*
+
+*"no"*
+
+*"my confidence in dealing with r code"*
+
+*"Good"*
+
+*"Actually understanding code!!"*
+
+*"I now have a solid foundation in R that I understand well and can keep building on. I came away with skills I can actually use in future work."*
+
+*"studying consistently before every class"*
+
+*"That I was able to get through a coding class"*
+
+*"that i am no longer intimidated by coding!"*
+
+*"That I went from having no coding experience and a fear of computers to being proficient in an entire coding language."*
+
+*"coding"*
+
+*"That I can do some kind of code now"*
+
+*"I'm not scared of code"*
+
+*"everything"*
+
+*"learning so quikcly"*
+
+*"keeping up"*
+
+*"Well-structured course with clear explanations and helpful sessions."*
+
+*"i learned R"*
+
+*"Keeping up (mostly) with the material."*
+
+*"Learning R with no coding experience"*
+
+*"everything"*
+
+*"learnt to do the same thing in R"*
+
+*"Completing it"*
+
+*"Getting an A/A-"*
+
+*"Adapting to it's speed"*
+
+### What, if anything, could you have done differently in approaching this course?
+
+*"Do more practice alone"*
+
+*"I could have used the resources provided to self-study beyond the topics covered in the course."*
+
+*"while there were already numerous resources provided, I could have looked for more or at least tried to go through all of them!!"*
+
+*"Practicing more!"*
+
+*"no"*
+
+*"Good"*
+
+*"perhaps, collected worked with primary dataset for final project"*
+
+*"Could have done assignments earlier and attended more classes"*
+
+*"Put more time outside the practice work assigned to improve my skills further."*
+
+*"Gone to more office hours"*
+
+*"nothing"*
+
+*"more practice"*
+
+*"Well-structured course with clear explanations and helpful sessions."*
+
+*"Practiced outside of worksheet and assignments"*
+
+*"Booked more office hours"*
+
+*"nothing"*
+
+*"mugged up syntaxes"*
+
+*"Nothing"*
+
+*"Given it more time"*
+
+### Would you like to share any other insight towards your learning in this course?
+
+*"Coding is not as intimidating anymore:))"*
+
+*"no"*
+
+*"Good"*
+
+*"What a wonderful class. Thank you."*
+
+*"Thank you for a genuinely enjoyable semester. It was a pleasure to be in this class."*
+
+*"R is very transerable skill, take it even if you are not into statistics"*
+
+*"None"*
+
+*"Thank you so so much professor, you were genuinely one of the best professors i have ever had!"*
+
+*"I think this is a must take course for all Ashoka students. Learning to code in the day and age of LLMs has taught me how to think more logically and given me a lot of confidence in my ability to deal with data. This is way more than just a coding course."*
+
+*"none"*
+
+*"everyone should take this course"*
+
+*"had so muhc fun"*
+
+*"love you akshay"*
+
+*"Well-structured course with clear explanations and helpful sessions."*
+
+*"Enjoyed it and had fun, thank you!"*
+
+*"what a course. what a man."*
+
+*"No"*
+
+## Return of the Wild: the Practice and Science of Ecological Restoration and Rewilding (ES-2722-1), Ashoka University, 2026
+
+Visiting Professor, Ashoka University, India, Aug-Dec 2026
+
+| Question | Mean score (out of 5) | Respondents |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Overall mean score | 4.82 | 6 |
+| The instructor clearly articulated objectives for the course. | 5.00 | 6 |
+| The instructor explained concepts clearly. | 4.67 | 6 |
+| The course engaged and challenged students intellectually. | 4.83 | 6 |
+| The instructor emphasized critical thinking. | 4.67 | 6 |
+| The instructor explained clearly how the students would be evaluated. | 4.83 | 6 |
+| The instructor designed and used fair grading procedures. | 5.00 | 6 |
+| The instructor demonstrated concern about whether students were learning. | 4.83 | 6 |
+| The instructor was available for consultation outside class. | 4.67 | 6 |
+| The instructor gave useful feedback on assignments. | 4.50 | 6 |
+| The course content met the objectives set out in the syllabus. | 5.00 | 6 |
+| Overall, your subjective assessment of the course was that it was | 4.83 | 6 |
+| Overall, your subjective assessment of the instructor was | 5.00 | 6 |
+
+### What stood out for you in the instructor and in the course?
+
+*"The proff was very active and had very good initiatives."*
+
+*"field trips"*
+
+*"I think the instructor was very enthusiastic about the material they were teaching and was very concerned throughout the course about whether we were getting the material. The course was very informational and interesting."*
+
+*"The professor is a deeply kind and knowledgeable person. He was very empathetic and approachable and I really enjoyed the class! I liked how it complicated our understanding of rewilding and ecology, and I think I will take many of these learnings forward in my life."*
+
+*"The course was extremely engaging and didn't often pick a singular point of view. We explored topics from a variety of different lenses"*
+
+*"It was a joy to be in Prof. Surendra's class. He was always clear about the concepts he would be teaching and linking them back to lessons that had been taught prior. He was aware of the range of students in the class and was able to teach in a way that was comprehensible to all/"*
+
+### In what way do you think the course could be improved?
+
+*"Have more fieldwork"*
+
+*"more guest lectures"*
+
+*"I think the expectation of course is fair, but not fair for a 2000-level course. There are a lot of elements in the course that would be more suitable if it were a 3000-level course, in terms of the concepts being taught as well as the number of assignments."*
+
+*"No way"*
+
+*"The course has a lot of technical knowledge, hence mentioning potential pre-requisits or making it a 3000 level course. More regular feedback on the weekly assessments conducted."*
+
+### Which course materials and/or assignments did you find most useful and which ones did you find least useful?
+
+*"all the quizzes were lovely I LOVED the book report thing made me read an amazing book"*
+
+*"I enjoyed all of it. I think the book review with presentation and field trips was definitely helpful to the course."*
+
+*"Useful- Slides, Videos, Nature walks"*
+
+*"Most useful were the papers and ppts"*
+
+*"All were useful My personal favourite were the field trips"*
+
+### After attending the course, my interest in the subject has
+
+| Response | Respondents | Percent |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Increased significantly | 6 | 100% |
+
+### What, if anything, do you count as an achievement for you in this course?
+
+*"Being able to read and do some research about restoration"*
+
+*"the book report it has my soul"*
+
+*"Along with all that I learnt from the course material, I think an achievement is also being able to think about restoration, rewilding, and invasive species with more care and intention--- what is right and wrong regarding/related to these topics has a lot to do with what benefits humans, so to be able to realize that and think beyond it."*
+
+*"That I tried my best to engage with the material and found it very applicable to the world around me. I am genuinely seeing things very differently"*
+
+*"Being able to identify ecosystems and what stage they might be, and having the curiosity to study it."*
+
+### What, if anything, could you have done differently in approaching this course?
+
+*"engaged with what I could contribute outside the classroom more"*
+
+*"I think being more regular with readings would have been helpful for me."*
+
+*"I think I tried my best?"*
+
+*"I would like to have studied outside the expansive syllabus content to help create"*
+
+### Would you like to share any other insight towards your learning in this course?
+
+*"akshay pls leave the classroom go do your thing in the outdoors thanks for everything"*
+
+*"It was a super interesting class with so much to learn and enjoy while doing so."*
+
+*"It was a pleasure to be there!"*
+
+## Vegetation sampling for Indian Forest Service probationers, Indira Gandhi National Forest Academy, 2026
+
+Instructor, Indira Gandhi National Forest Academy, Dehradun, India, Sep 2026 (in collaboration with Atul Joshi and Harikrishnan V.R.)
+
+Training Indian Forest Service probationers on vegetation sampling for forest conservation and management
+
+| Rating of the Vegetation Module | Respondents | Percent |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Excellent | 11 | 25.6% |
+| Very Good | 15 | 34.9% |
+| Good | 11 | 25.6% |
+| Average | 6 | 14% |
+| Total | 43 | 100% |
+
+## Fantastic Plants and Where We Find Them (and Why) (ES-3171), Ashoka University, 2025
+
+Visiting Professor, Ashoka University, India, Aug-Dec 2025
+
+| Question | Mean score (out of 5) | Respondents |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Overall mean score | 5.00 | 2 |
+| The instructor clearly articulated objectives for the course. | 5.00 | 2 |
+| The instructor explained concepts clearly. | 5.00 | 2 |
+| The course engaged and challenged students intellectually. | 5.00 | 2 |
+| The instructor emphasized critical thinking. | 5.00 | 2 |
+| The instructor explained clearly how the students would be evaluated. | 5.00 | 2 |
+| The instructor designed and used fair grading procedures. | 5.00 | 2 |
+| The instructor demonstrated concern about whether students were learning. | 5.00 | 2 |
+| The instructor was available for consultation outside class. | 5.00 | 2 |
+| The instructor gave useful feedback on assignments. | 5.00 | 2 |
+| The course content met the objectives set out in the syllabus. | 5.00 | 2 |
+| Overall, your subjective assessment of the course was that it was | 5.00 | 2 |
+| Overall, your subjective assessment of the instructor was | 5.00 | 2 |
+
+### What stood out for you in the instructor and in the course?
+
+*"Hands on learning without being too complex"*
+
+### In what way do you think the course could be improved?
+
+*"Less content maybe?"*
+
+### Which course materials and/or assignments did you find most useful and which ones did you find least useful?
+
+*"All of them"*
+
+### After attending the course, my interest in the subject has
+
+| Response | Respondents | Percent |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Increased significantly | 1 | 50% |
+| Increased | 1 | 50% |
+
+### What, if anything, do you count as an achievement for you in this course?
+
+*"Always coming to class"*
+
+## Wrangle and Visualise Data in R (ES-2296/PSY-3050), Ashoka University, 2025
+
+Visiting Professor, Ashoka University, India, Aug-Dec 2025
+
+| Question | Mean score (out of 5) | Respondents |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Overall mean score | 4.88 | 17 |
+| The instructor clearly articulated objectives for the course. | 4.82 | 17 |
+| The instructor explained concepts clearly. | 4.94 | 17 |
+| The course engaged and challenged students intellectually. | 4.94 | 17 |
+| The instructor emphasized critical thinking. | 4.82 | 17 |
+| The instructor explained clearly how the students would be evaluated. | 4.76 | 17 |
+| The instructor designed and used fair grading procedures. | 4.88 | 17 |
+| The instructor demonstrated concern about whether students were learning. | 4.82 | 17 |
+| The instructor was available for consultation outside class. | 4.94 | 17 |
+| The instructor gave useful feedback on assignments. | 4.94 | 17 |
+| The course content met the objectives set out in the syllabus. | 4.88 | 17 |
+| Overall, your subjective assessment of the course was that it was | 4.88 | 17 |
+| Overall, your subjective assessment of the instructor was | 4.94 | 17 |
+
+### What stood out for you in the instructor and in the course?
+
+*"Extremely helpful, cared about my learning outcomes a lot, made me want to do better from my side, almost forced me into doing better."*
+
+*"Akshay was an extremely fun and knowledgable professor to learn from, especially teaching a course like R which can get redundant at times, it was good to have a passionate professor who taught us in a simple and accessible manner. What stood out to me the most was how approachable he was throughout the semester."*
+
+*"liked learning a new language and also some statistics stuff on the way"*
+
+*"The course taught a language the way it should be taught allowing students to take time to get used to it and apply it enough for it to become memory, which was very helpful"*
+
+*"Responsive to student needs, open to adaptation, great instructor"*
+
+*"Projects and worksheets"*
+
+*"I loved that Professor explained everything super well. He was very concerned about the understanding of the students and would not move on, unless everyone (at least the majority) was on the same page."*
+
+*"Emphasised a lot on student learning. Tried to make things low stakes so that learning trumps anything else. Very sweet and understanding. Made it open to all streams."*
+
+*"Despite this being his first course, he had an amazing structure throughout the semester. Was flexible to a few changes. He genuinely cared about whether we were learning or not. Did his best to hone our skills and intuition about the language R and its applications."*
+
+*"Prof is very enthusiastic, fun and engaging. Best course ever."*
+
+*"The professor was very involved with the class, going from person-to-person, making sure everyone was on the same page. He also revised the concepts multiple times while introducing new concepts that would build up the previous knowledge."*
+
+*"He was amazing"*
+
+*"I really liked that Akshay emphasised students having the ability to teach themselves R concepts after the course was over. This is something I now feel like I have the ability to do and I am excited to continue teaching myself more R concepts after the course is over. I also loved how beginner friendly the course was. I feel like this made it very accessible to students from all disciplines. I came to the course knowing almost nothing about R, and now I feel like I have a good grasp on many R concepts. The way everything was broken down and taken at the students' pace was incredibly helpful, and helped me to really enjoy coding."*
+
+*"The course was rigorous yet a great introduction to R and related concepts (statistics, visualisation and research)"*
+
+*"he was so nice and vv accommodating and his focus on our concepts being clear rather than marks was so helpful in the learning process"*
+
+*"concept clarity"*
+
+### In what way do you think the course could be improved?
+
+*"Maybe front loading the course too much does not do as great a job because people may lose interest as it is anyways something entirely new for all of us. Also maybe better planning of how long a concept is going to take to teach, a quiz is going to take to complete etc."*
+
+*"I think as a complete beginner in R, the course felt a little fast and out of control at times. Also being a busy semester, it was hard to find time to practice and catch up with everything happening in class. So a little slower pace and spending more time with concepts could’ve helped with retention."*
+
+*"I think it was pretty perfect this time."*
+
+*"There were a lot of changes which makes it hard to keep up. Also there were a lot of worksheets and quizzes (which were later adjusted for) which created a lot of work, even during Diwali."*
+
+*"The quiz time could be made a little longer. But this was also fine. The course was great"*
+
+*"Nothing as such"*
+
+*"Maybe make attendance policy a little more strict so that the students do not skip out on a class, ending up being left behind since the course inherently is fast-paced (which is a good thing)."*
+
+*"nothing"*
+
+*"The course could be improved by including less lengthy worksheets- they become more doable and less stressful."*
+
+*"it was very fast paced which was scary for someone who has never coded before even when i was practicing outside of class it was taking me a lot of time to get stuff and he did adjust the syllabus for us quite a bit but it was vv fast fast"*
+
+### Which course materials and/or assignments did you find most useful and which ones did you find least useful?
+
+*"Maybe smaller worksheets but more in number would be better than a quiz every class"*
+
+*"The worksheets were very useful and helped with practising a lot, just a little long to get through at times. I’m also grateful for the last class with Dr Srishti Goel, it was very helpful to listen to her experiences as a psychology major myself."*
+
+*"the ggplot worksheet, final project and midterm in that order for most useful"*
+
+*"Most useful - worksheets Least - final"*
+
+*"All were useful"*
+
+*"Because the quizzes were happening every class, they kept me on my toes, and I never fell behind. I loved doing the final project as well."*
+
+*"The quizzes and long assignments were very good"*
+
+*"All the material given like PPT and worksheets. The course is very useful for statistics."*
+
+*"quizzes and worksheets were very helpful for staying on track."*
+
+*"I think the worksheets could have been split into smaller chunks. It was too daunting to complete personally, since the sheer amount of questions made me want to do the assignment less."*
+
+*"everything was useful"*
+
+*"All materials were incredibly useful in facilitating learning"*
+
+*"In classes quizzes are helpful and the one least helpful was the duration given to base r in comparison to visualisation."*
+
+*"all the worksheets were so useful"*
+
+*"live doubt solving"*
+
+### After attending the course, my interest in the subject has
+
+| Response | Respondents | Percent |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Increased significantly | 12 | 70.6% |
+| Increased | 4 | 23.5% |
+| Remained the same | 1 | 5.9% |
+
+### What, if anything, do you count as an achievement for you in this course?
+
+*"I think as someone who has always found coding intimidating and started with that under confidence in the course, my biggest achievement is my increased familiarity with R and more faith in myself to be able to do statistical analysis on it."*
+
+*"the final data project, nice to see a deliverable that speaks to your learnings and work come out of a course"*
+
+*"the fact that i applied the course knowledge to other courses and got fantastic grades for those assignments."*
+
+*"Learning a new language"*
+
+*"Good"*
+
+*"Getting introduced to the world of data analysis through programming software!"*
+
+*"Learning R"*
+
+*"Learning a whole new coding language."*
+
+*"Have learnt a new skill (kind of?)"*
+
+*"I learnt R!"*
+
+*"I learnt to code"*
+
+*"Ability to clean data successfully for the data wrangling project. I had a very good grasp of the basics of R because of the way the course was taught and because of this I was able to figure things out quite smoothly and even leverage the stringr package for my assignment."*
+
+*"Achievement is being able to finish the report"*
+
+*"literally being able to do any question is a huge achievement for me"*
+
+### What, if anything, could you have done differently in approaching this course?
+
+*"Practiced more lol"*
+
+*"nothing"*
+
+*"More practice"*
+
+*"Good"*
+
+*"Perhaps ask more questions? And express my thoughts a bit more? I could have been a bit more dependent on the class and the teaching team, for the better."*
+
+*"Practiced more"*
+
+*"I definitely should have invested some more time in the course to be more thorough in my base R understanding but due to other heavy coursework from other course I was a little overwhelmed. I would practise more if possible."*
+
+*"no"*
+
+*"I wish I had spent more time on some of the concepts."*
+
+*"Be regular and practice after classes or before."*
+
+*"idk practiced more i guess clearly"*
+
+### Would you like to share any other insight towards your learning in this course?
+
+*"Good"*
+
+*"I would like to say: Thank you very much, Professor! Had sooooo much fun doing this course! Wishing you a great journey ahead :)"*
+
+*"Mapping an idea then coding it"*
+
+*"Great course, Great Professor."*
+
+*"I'm glad I will be able to carry what I learnt from this course to conduct analysis in my other courses! Extremely helpful 100/10 course :) Big fan of Akshay!"*
+
+*"no"*
+
+*"One of my favourite courses!"*
+
+*"The insight is that it will only come with practice."*
+
+*"i learnt"*
+
+## Indica School of Field Ecology and Conservation, 2025
+
+Instructor, Indica School of Field Ecology and Conservation, Dec 2025
+
+Mentoring students on course projects: asking questions and answering them through field work, data analysis, and writing
+
+| Question | Mean score (out of 5) | Respondents |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Rating of the instructor (very poor, poor, average, good, excellent) | 4.92 | 13 |
+
+12 of the 13 participants gave a rating of excellent and 1 gave a rating of good.
+
+## Vegetation sampling for Indian Forest Service probationers, Indira Gandhi National Forest Academy, 2024
+
+Instructor, Indira Gandhi National Forest Academy, Dehradun, India, Aug 2024 (in collaboration with Arundhati Das)
+
+Training Indian Forest Service probationers on vegetation sampling for forest conservation and management
+
+Scores are for the Vegetation Surveys module.
+
+| Question | Mean score | Respondents |
+|:------------------------------------------------------------|--------------:|--------------:|
+| How would you rate the delivery of topics by the following resource persons? (Akshay Surendra) | 3.56 out of 4 | 36 |
+| How would you rate your level of involvement for each module? | 3.40 out of 4 | 40 |
+| How would you rate the quality of course content? | 3.35 out of 4 | 40 |
+| How would you rate the instructors' content delivery in class and in field? | 3.48 out of 4 | 40 |
+| How would you rate the field session? | 3.38 out of 4 | 40 |
+| Did you find these modules relevant to your work as an IFS officer? | 2.90 out of 3 | 40 |
+
+### How would you rate the balance of topics between conceptual ideas on one hand, and factual/knowledge based ideas on the other?
+
+| Response | Respondents | Percent |
+|:------------------------------------------------------------|--------------:|--------------:|
+| 4 - Good | 23 | 57.5% |
+| 3 - Could be better | 13 | 32.5% |
+| 2 - Could be better | 2 | 5% |
+| 1 - Poor | 2 | 5% |
+
+### (Optional) Do you have anything to share, either specific to a module or about the entire field module? Anything that would help some/all of us improve this course for future batches of IFS probationers?
+
+*"Overall, the module was excellent. Thank you for arranging such a well-organized session and for providing expert faculty. If possible, please consider extending the duration of the module."*
+
+*"The duration of the course should have been longer. At least 2 days for each module. There was a lot packed within the classroom sessions, though every topic discussed in the class was important. Therefore, giving more time for each topic would have been better."*
+
+*"Pls skip the intro part about types of forest and vegetation as we have already intensively regarding the same."*
+
+*"Kindly include more such teaching methodological topics where we have on field exposure as well. In small groups and activity based modules we can learn much and remember things better. Thank you sir"*
+
+*"It was one of the finest and well planned module keeping in mind the Trainees requirements."*
+
+*"By far the best module with dense content and with balanced theory and field exercises"*
+
+*"These modules specially the one at WII and Grassland can be a bitter longer. As they were interesting and were highly relevant to our field world."*
+
+*"Nothing in particular"*
+
+*"We need more of such practical and good modules"*
+
+## Introduction to R programming, National Centre for Biological Sciences, 2024
+
+Instructor, MSc program in Wildlife Biology & Conservation, NCBS, India, 2024 (in collaboration with Anand M. Osuri, in-person)
+
+| Question | Mean score (out of 5) | Respondents |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Instructor evaluation: overall mean score | 4.73 | 18 |
+| Instructor evaluation: Communication of ideas & information | 4.44 | 18 |
+| Instructor evaluation: Delivering clear and well-structured presentations (if applicable) | 4.67 | 18 |
+| Instructor evaluation: Availability to assist with the course | 4.83 | 18 |
+| Instructor evaluation: Punctuality in coming to the class | 4.78 | 18 |
+| Instructor evaluation: Respect & concern for students | 4.78 | 18 |
+| Instructor evaluation: Stimulation of interest | 4.72 | 18 |
+| Instructor evaluation: Enthusiasm for the subject | 4.89 | 18 |
+| Instructor evaluation: Encouragement of independent thinking | 4.72 | 18 |
+| Module evaluation: Course content | 4.61 | 18 |
+| Module evaluation: Adequacy of time for the module | 4.28 | 18 |
+| Module evaluation: Appropriateness of assignments | 4.67 | 18 |
+| Module evaluation: Adequacy of practicals, if relevant | 4.72 | 18 |
+| Module evaluation: Availability of literature | 4.61 | 18 |
+| Module evaluation: Learning at the end of module | 4.44 | 18 |
+
+### Did you find the overall course useful? Please elaborate, if yes or no
+
+*"Yes, the course helped me in understanding how important coding is for our applied field works"*
+
+*"Yes.Overall course was extremely useful.Learned some new techniques to use R efficiently."*
+
+*"The course was immensely useful for someone like me learning a language like R for the first time. It was perfectly structured and paced."*
+
+*"Yes, the lesson learned from this course will be often used in the next semester, final research project, and then in conservation work"*
+
+*"Yes, it was very interesting and useful"*
+
+*"Yes, it was very insightful and equipped us to think independently when faced with a problem"*
+
+*"The course was really good, and I enjoyed it a lot overall. Both the instructors were really good and instrumental in looking over the progress we all made at the individual level and keep us in practice through multiple assignments."*
+
+*"Yes it was an amazing and very useful course and as this was my first time exploring programming it was a great experience where I learnt many new things and it instilled an urge to learn more about programming."*
+
+*"Yes, It was my first time for any coding language and i found it interesting. I was able to understand it clearly,"*
+
+*"Yes, I was very new to coding before this course and now, I enjoy working in R and find solutions to my problems myself using the web."*
+
+*"Yes essential course leading upto working with data in future"*
+
+*"Yes, R programming course was a very new concept for me, and I can say that by the end of the course I really enjoyed learning R"*
+
+*"Yes. This course helped me get started with R, learn about the myriad of things one can do with its help, and learn how to troubleshoot."*
+
+*"Yes, the course was very well structured. It achieved its objectives and made me confident in using R."*
+
+*"Super Super useful! Everything circles back to R :)"*
+
+*"Very useful"*
+
+*"Yes, very much! I've been looking forward to learn more about R and I've learned a lot. Dr. Anand and Dr. Surendra taught the course at a great pace and was very helpful. The course structure and system was well planned where they started from the very basics and building into more complex topics and coding."*
+
+*"Helped me brush up on my R, and take another look at the basics. In some areas, made me reconsider how I have used R so far."*
+
+### What part of the course was most helpful to you? Please mention the details here.
+
+*"Data sorting and visualization"*
+
+*"Data visualisation"*
+
+*"The lecture-practice set up was very efficient. Specially by the end of the course getting enough time to have hands on practice was really helpful too."*
+
+*"The most helpful is wrangling as it let me learn deeper in deal with huge amount of data and way to analyse."*
+
+*"Generally, the course cover most of the interesting topics; especially the part of ggplot."*
+
+*"The approach of teaching"*
+
+*"The part of the course where trouble shooting was taught independently and also the part of using ggplot and other data wrangling techniques such as Pivot longer and wider. Plus the inclass assignments and take home assignments were also designed quite well."*
+
+*"Analysing a huge data in R, which would be otherwise confusing was one of the most helpful concept to me."*
+
+*"Sessions where they show us a function and we have to duplicate it and experiment on it."*
+
+*"I think the course not only introduced me to coding in R but also made me self-dependent on how I can continue working on it and go from basic level to slightly advanced level. I think providing the confidence that you can learn on your own once you understand the basic seemed very helpful to me."*
+
+*"Not just a specific part whole course was fun"*
+
+*"The last lecture was exceptionally well done, we got the broader idea of using R. We had multiple practice sessions which made us get familiar with the R interface."*
+
+*"Data visualisation was most fun. Helped understand graphs better, now that we've started making graphs ourselves."*
+
+*"Take home assignments were a great way to practice my learnings."*
+
+*"The assignments were a great way to revise and apply what we learnt at our own pace. They also offered the room to explore more."*
+
+*"Tidyverse package"*
+
+*"Actually, the assignments, quizzes and the final exam was the most helpful for me. Because in these types of subjects, you learn the rationale and basics from the classroom and you learn further by doing it on your own and testing yourself. The assignments, quizzes and final exam complemented the lectures and practical sessions."*
+
+### Please add any additional comments you might have here.
+
+*"Overall, couldn’t have asked for a more well structured and a well delivered course!"*
+
+*"Overall, great course and fantastic support from both the instructors."*
+
+*"If I can recall right, the goal of the course was to concentrate on those students whose R background is weak, but I really don't think that was fulfilled as most of the attention was given/taken by students who knew R from before itself, leading to less confidence in students who didn't have background in R. At least I faced that."*
+
+*"Ananda and Akshay are amazing teachers. They helped each of us achieve our goals in R. Thank you!"*
+
+*"Thank you MO and Akshay. I will surely build on the knowledge that you've imparted to me and apply it on my researches and on conservation."*
+
+### How valuable were guest lectures (if applicable)?
+
+*"No guest lecture"*
+
+### What are the strengths of the course?
+
+*"The feasibility and continuous learning process"*
+
+*"Application of this course in other courses finds useful"*
+
+*"The course has many resources that share by professor, which is good to learn more after class."*
+
+*"It is first time to handed on R programming, it is Comprehensive Statistical Analysis and Data Visualization. Especially lecturers are skilful and care about students."*
+
+*"The ease of communication with the instructors. The basic part of R covered all in all by the instructors going from the very basics to the harder part of R where graphs have to be maded and all the assignments."*
+
+*"It aids complete beginners to flow through smoothly through the course and develops an interest in programming."*
+
+*"Interactions and the practical implications of the course."*
+
+*"Made me more proficient in R programming."*
+
+*"To be able to wrangle data and make data collection and analysis fun and to get the gist of it. And self learning."*
+
+*"Good pace."*
+
+*"Beginner friendly; Practical, not prescriptive; Strengthens basics; Dives into ways we can self learn or troubleshoot independently."*
+
+*"Encouraged us to practice and learn R ourselves"*
+
+*"The R course itself is a strength. It was better, much better, that it was taught by practicing ecologists as the examples and application made more sense in-line with the program. That made it easier to understand."*
+
+*"Presents information very clearly."*
+
+### How could this course be improved, if necessary?
+
+*"More focus on the ggplot and other visualization applications would prove more helpful"*
+
+*"Addition of few more important data analysis content"*
+
+*"Some lessons were fast."*
+
+*"A bit more attention on students who are not familiar with the R interface would be nice."*
+
+*"No improvement in R course necessary. Need more time to self-learn instead."*
+
+*"Incorporating data management tools such as GitHub :)"*
+
+*"A few more classes would have been great but it was understandable since this semester was shorter than it was supposed to be. Those additional few classes would be to spread the classes of the subjects as it got a little bit too stuffed when almost of all of the classes were overlapping with a bunch of reading assignments, quizzes and other stuff and that made it difficult to find time outside of classes to focus deep learning not only R but other subjects as well."*
+
+*"Some bonus questions or assignments with a much higher difficulty would have been fun (maybe a system where we can choose between a relatively easy and difficult assignment beforehand?)"*
+
+### Open ended comments
+
+*"Worksheets were vital which helped me prepare for exams"*
+
+*"The course changed my idea of coding and programming and made me really like and enjoy it. I'm happy that I got to take a course like this one, which was very new for me."*
+
+*"Overall it was a great course on R. Thank you, once again."*
+
+## Introduction to R programming, National Centre for Biological Sciences, 2020
+
+Instructor, MSc program in Wildlife Biology & Conservation, NCBS, India, 2020 (in collaboration with Anand M. Osuri, online)
+
+| Question | Mean score (out of 5) | Respondents |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Instructor evaluation: overall mean score | 4.77 | 16 |
+| Instructor evaluation: Communication of ideas & information | 4.63 | 16 |
+| Instructor evaluation: Delivering clear and well-structured presentations (if applicable) | 4.69 | 16 |
+| Instructor evaluation: Availability to assist with the course | 4.88 | 16 |
+| Instructor evaluation: Punctuality in coming to the class | 4.88 | 16 |
+| Instructor evaluation: Respect & concern for students | 4.88 | 16 |
+| Instructor evaluation: Stimulation of interest | 4.69 | 16 |
+| Instructor evaluation: Enthusiasm for the subject | 4.75 | 16 |
+| Instructor evaluation: Encouragement of independent thinking | 4.75 | 16 |
+| Module evaluation: Course Content | 4.25 | 16 |
+| Module evaluation: Adequacy of time for the module | 4.44 | 16 |
+| Module evaluation: Appropriateness of assignments | 4.69 | 16 |
+| Module evaluation: Adequacy of practicals, if relevant | 4.46 | 13 |
+| Module evaluation: Availability of literature | 4.07 | 15 |
+| Module evaluation: Learning at the end of module | 4.56 | 16 |
+
+### How valuable were guest lecturers (if applicable)?
+
+*"yes"*
+
+### What are the strengths of the course?
+
+*"I think the flipped classroom method worked really well, where we learnt by actually doing the code ourselves and making full use of the lecture time to discuss doubts. Also, the weekly google forms before each class helped a lot with this as well, it made me go over the worksheet again, gather my thoughts, analyse my doubts and put them into words, which was very helpful."*
+
+*"I think the online medium worked really well for this course - not just because it was the kind of course that could be done remotely, but because of how well Akshay and Anand adapted it to the medium. The guided worksheets were definitely the biggest strength of the course and they enabled me to learn on my own and at my own pace, which helped me tinker around with the code and debug errors myself. The classes during the week helped me resolve doubts that remained and prepared me to face the assignments at the end of the week. The proactive-ness of Akshay definitely was a key strength - from the forms he would send out to gauge our progress with the guided worksheets, to answering doubts over emails and staying back online after classes - these made me engage with the course more."*
+
+*"With coding a necessary component the course very nicely introduces to R. The structuring of the classes with worksheets and discussions made it a very smooth learning curve."*
+
+*"Usage of real life datasets with practical questions to be answered. The design of the course, building up from the basics. The worksheets that were available for reference. And the memes in those worksheets."*
+
+*"Dr. Anand and Akshay both are excellent at teaching R and were very helpful and patient with us. The worksheets were constructive and beneficial. And the course structure, where we first solve the worksheets and then discuss with the faculty was very unique and helpful."*
+
+*"it helps your knowledge and skill set on how to deal with data which is a very important aspect for the research field."*
+
+*"1. Introduces the subject in a gentle way. Great for beginners 2. Encourages students to explore and learn on their own, but with assistance available, if required 3. Equips the student with the skills required to understand and learn new things in R (things not covered in the course)"*
+
+*"The worksheets"*
+
+*"The worksheet format followed by group discussions helped understand the concepts very well."*
+
+*"Anand and Akshay are both extremely passionate about the subject. They also understood that remote classrooms come with certain communication challenges - instead of poking at us to interact or telling us that we weren't interacting enough, they created a safe space and engaging atmosphere where people wanted to interact. They provided a comprehensive overview of the fundamentals of the R programming language, so that we can approach problems in a systematic way. Finally, they were also very supportive and encouraging of people wanting to explore further, such as by providing resources for those who were interested in learning RMarkdown. The assignments provided clear instructions with no ambiguity, and a step-by-step introduction to the topic. The flipped-classroom approach was extremely effective."*
+
+*"The course starts provides an amazing exposure to basics in R and provides a platform for analysis which is apropos in other subjects such as basic and advanced stats."*
+
+*"The structuring behind setting students up for self-learning was established and well thought out. The pacing was appropriate as well."*
+
+*"The faculty really....this course stands as one of the best courses in the program with very well timed lectures, assignments and lots of discussions"*
+
+*"this formed the foundation for R programming. For most of us, it was completely new. And we could build upon it and started doing analyses by our own"*
+
+### Did you find the assignments given relevant to the course content?
+
+| Response | Respondents | Percent |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Yes | 16 | 100% |
+| No | 0 | 0% |
+
+### How could this course be improved, if necessary?
+
+*"Worksheets 3 and 4 had a lot packed into it, and I feel a little more time for these, or breaking it up into maybe one more worksheet would have helped."*
+
+*"I felt that the course could have been longer, covering more topics including GIS in R and other advanced topics. The learning curve was steep, especially from week 2 to week 4 and hence I don't think I would have found it very hard to follow if the course covered more advanced topics later on."*
+
+*"by not doing it online"*
+
+*"If students could be given independent projects to work on (using whatever skills they find relevant), that would be quite helpful in encouraging independent thinking"*
+
+*"This is a small nitpick. Speaking for myself, I found the course a little too easy. I wouldn't have minded if the material covered was a more advanced."*
+
+*"Addition of Spatial statistics in R so that the students have a fair bit of exposure on those topics."*
+
+*"Adding an introduction to the date and time data types and a portion on working with the same would be really helpful. Inclusion of the topic on user-made functions would be crucial as well. (These were already considered by the faculty and the time availability seemed to have hindered the addition of these into the content, however these definitely seem to be vital topics.) The coursework was partitioned well into basics and from there towards different areas of importance, however after a portion is completed, maybe a quick-round up of how the covered tasks could be performed using different code/packages would broaden the scope regarding the available tools quite a bit. A great deal of the course utilised the tidyverse collection of packages, however maybe covering a bit of the base R would be helpful. Some tasks, while clearly more suited to be executed using these better developed, more powerful packages, can really at times be achieved with simpler, basic functionality, and going through that, maybe very quickly even, would be great."*
+
+*"The course addressed everything that it covered really well, so maybe the scope can be expanded a little more to include other valuable things apart from what is already there"*
+
+### Were you satisfied with the input from the faculty involved in the field trip?
+
+*"If this refers to Pachmarhi, yes!"*
+
+*"Yes"*
+
+*"No field trips."*
+
+### What could be done differently in this field program?
+
+*"Planning the assignment before bird data collection instead of after, would have helped in better data collection."*
+
+*"It would be helpful if some topics of GIS and Mapping in R are covered in this course."*
+
+### Open ended comments
+
+*"I had never learnt a programming language before and I was a little unsure before the course started as to how well I'd be able to pick it up, but now I feel pretty confident about using R. I would like to thank both Anand and Akshay for this, and for helping me get the most out of this course, despite it being online."*
+
+*"Even though the entire module was online, Akshay and Anand adapted it wonderfully well to make it suit the platform without compromising on its functionality. The model that was followed - the guided worksheets that were sent out in the beginning of the week, the classes during being used to clear doubts and the individual worksheets that were due at the end of the week - worked perfectly for this course and the medium. The amount of work that went into making the worksheets were very apparent, as they were easy to follow yet challenging. We might think of an online course being sub-par to an in-person course, but this course did not make me feel that way at all. Overall, I really enjoyed this course and would thank Anand and Akshay for making it so."*
+
+*"The course was a great introduction to R especially for those new to programming. I would've liked if we could have a short workshop on using R in GIS or other more advanced applications as well."*
+
+*"I loved this course. The assignments were fun, and Anand and Akshay remembered little details, such as when they included datasets from Nepal and Mongolia, where our international classmates are from, or providing little trivia (such as Feynman's map of a cat) or fun facts about the NCBS campus."*
+
+*"Thank you Anand and Akshay. It was amazing to learn from you both."*
+
+*"Thank you for this to both the faculty. Really appreciate the work that went into delivering this online. Not particularly for this course, however the following was a suggestion earlier put forward to the faculty too. Utilising the free to use online platform 'Discord' for courses, especially for coursework updates and all forms of post-class communication, can prove extremely useful, regardless of the course being delivered online/offline. Highly recommend that it be tried in the future."*
+
+*"The instructors were amazing. They even found extra time for addressing many of our questions and doubts individually. Even though, it was conducted through an online platform, the instructors did a great job in delivering the subject"*
+
+## Write your Science: Introduction to Scientific Writing, National Centre for Biological Sciences, 2024
+
+Teaching Assistant, MSc program in Wildlife Biology & Conservation, NCBS, India, Aug-Dec 2024
+
+| Question | Mean score (out of 5) | Respondents |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Instructor evaluation: overall mean score | 4.59 | 17 |
+| Instructor evaluation: Communication of ideas & information | 4.47 | 17 |
+| Instructor evaluation: Delivering clear and well-structured presentations (if applicable) | 4.50 | 16 |
+| Instructor evaluation: Availability to assist with the course | 4.71 | 17 |
+| Instructor evaluation: Punctuality in coming to the class | 4.53 | 17 |
+| Instructor evaluation: Respect & concern for students | 4.81 | 16 |
+| Instructor evaluation: Stimulation of interest | 4.53 | 17 |
+| Instructor evaluation: Enthusiasm for the subject | 4.56 | 16 |
+| Instructor evaluation: Encouragement of independent thinking | 4.65 | 17 |
+| How much did your scientific writing skills improve (reading, writing, citing) after taking the course? (scale of 0-5; 0: no change, 5: drastic improvement) | 3.50 | 12 |
+| Module evaluation (Q8): Course content | 4.12 | 17 |
+| Module evaluation (Q8): Adequacy of time for the module | 3.82 | 17 |
+| Module evaluation (Q8): Appropriateness of assignments | 3.82 | 17 |
+| Module evaluation (Q8): Adequacy of practicals, if relevant | 3.29 | 14 |
+| Module evaluation (Q8): Availability of literature | 4.29 | 17 |
+| Module evaluation (Q8): Learning at the end of module | 4.00 | 17 |
+| Module evaluation (Q9): Course content | 4.00 | 16 |
+| Module evaluation (Q9): Adequacy of time for the module | 3.88 | 16 |
+| Module evaluation (Q9): Appropriateness of assignments | 3.75 | 16 |
+| Module evaluation (Q9): Adequacy of practicals, if relevant | 3.31 | 13 |
+| Module evaluation (Q9): Availability of literature | 4.27 | 15 |
+| Module evaluation (Q9): Learning at the end of module | 4.07 | 15 |
+
+### Did you find the overall course useful? Please elaborate, if yes or no
+
+*"Yes. Has to be one of my favorite course. Helped us understand how to write our science."*
+
+*"Yes, very useful for the whole MSc course and academic journey after the course"*
+
+*"Yes, it really helped us while we were formulating our first term paper."*
+
+*"Yes, the course was really helpful in structuring my term paper."*
+
+*"Yes, I learned a lot from this course about ways to write scientific papers. After this course, I have a better understanding of the communication methods used by scientists, and I feel more confident in writing scientific content."*
+
+*"Yes it was an useful, essential course which exposed me to scientific writing, for better communication of ideas to the global scientific community"*
+
+*"Yes. It helps me improve my writing skills"*
+
+*"Yes, it helped improve the way I write well in an academic way"*
+
+*"Yes it was useful in a few aspects in the sense that you have to have a clear structure in writing, and maintenance of a bibliography through Zotero"*
+
+*"Yes, the course was a good overall summary of do and donts of scientific writing."*
+
+*"Yes the course was extremely useful to help navigate the ways of Scientific writing."*
+
+*"Some parts of this course were very useful: I really liked the feedback and advice we received during our term-paper project. However, I felt that the course would be a lot more effective if there was an emphasis on writing tasks in class (or take home assignments) followed by feedback, rather than a theoretical approach to writing (although I understand the logistical difficulty with such an approach). Perhaps breaking this course into 'introduction to scientific writing' and 'Advanced scientific writing' could provide the extra time needed for more practical exercises alongside the theory?"*
+
+*"The online mode of instruction created a disconnect. I would've liked if we had an in-person instructor. The content that came through was super helpful, nonetheless."*
+
+*"Yes, the reason was that it was my first time learning scientific writing. It was a great and valuable experience because it helped me understand the fundamental principles of structuring a research paper. Through this process, I learned how to organize my ideas clearly, follow the standard format of scientific writing, and present my findings in a logical and coherent manner. This experience has been incredibly useful, as it has given me the confidence to write more effectively and communicate my research in a professional way. Now, I feel more comfortable following the structure of a scientific paper, including the introduction, methodology, results, and discussion sections."*
+
+### What part of the course was most helpful to you? Please mention the details here.
+
+*"In the beginning they explained what and how a scientific paper looks like, to start from scratch was the most helpful thing about this course for me."*
+
+*"Both reading the paper and writing with template is the most helpful part for me"*
+
+*"Every bit of it was extremely helpful"*
+
+*"Short writing exercises and setting small goals leading up to the final term paper."*
+
+*"doing assignment (writing the term paper), which allowed me to deeply understand how to read papers, synthesise and write out."*
+
+*"Structuring a paper, Sand clock format, Cutting down sentences and words"*
+
+*"I am someone who struggled with writing. So the whole course was very helpful"*
+
+*"In detail evaluation for how we need to write what we want to"*
+
+*"The most helpful part of the course was that the clear story-like portrayal of ideas is the most important thing when it comes to writing."*
+
+*"The term paper writing and critique."*
+
+*"Class assignments and writing of a term paper helped better my writing skills."*
+
+*"The feedback and advice received during the term-project writing process! I found the discussions with all three advisors invaluable!"*
+
+*"Akshay being present in the class, writing pointers on the board, summarising what Nitya was telling us."*
+
+*"I found the course to be very useful. The entire course was both interesting and helpful, as it provided me with valuable knowledge and practical skills. I gained a better understanding of scientific writing, including how to structure a research paper effectively."*
+
+### Please add any additional comments you might have here.
+
+*"it is very well structured course"*
+
+*"Offline class would be perfect"*
+
+*"More offline sessions would be more enganing"*
+
+*"It would be nice to have a grant writing module as well."*
+
+*"For me, online classes are hard to follow and give me covid flashbacks! Once again, I understand that this was a result of constraints at the time, I'm just mentioning it here because I feel Nitya as an instructor would have been able to get through to me far better in person!"*
+
+*"Love all 3 teachers"*
+
+### How much did your scientific writing skills improve (reading, writing, citing) after taking the course? (scale of 0-5; 0: no change, 5: drastic improvement)
+
+*"There is a long way to go, but as someone wo just got introduced to scientific writing through this course, I'd say may be a 3."*
+
+*"Reading 2-4, Writing 2-3, Citing 0-4"*
+
+*"Yet to see, but only in the long run I will be able to tell:)"*
+
+### How valuable were guest lectures (if applicable)?
+
+*"I dont remember any guest lectures."*
+
+*"Very valuable"*
+
+*"A lot."*
+
+### What are the strengths of the course?
+
+*"Nithya. The articles and papers we were asked to read at the start of the course."*
+
+*"Reading exercises with enough time before writing courses start"*
+
+*"I think just the online session would have been not ideal; hence, this hybrid of online + in-class teaching was really helpful."*
+
+*"Experienced teacher and materials"*
+
+*"The lecturer and the instructors' input to the course"*
+
+*"one-on-one feedback was useful"*
+
+*"Individual focus on each style"*
+
+*"The strengths of this course was that it communicated the correct concepts, and it also encouraged us to think critically at times."*
+
+*"The term paper topic and structure discussions."*
+
+*"It builds on your writing skills and helps improve them with Scientific aspects and general rules of Scientific writing."*
+
+*"The structure (the topics covered), and the instructors (Nitya, Akshay and Tarun)"*
+
+*"1. Akshay. He was an amazing TA. 2. The structure of the course content."*
+
+*"The course was well-structured, engaging, and highly practical. It provided clear guidance on scientific writing, helping me understand research paper structure, improve clarity, and enhance my academic writing skills."*
+
+### How could this course be improved, if necessary?
+
+*"Two hours of class could be reduced for sure."*
+
+*"Adding more practices and more assignments could be better"*
+
+*"Maybe turning it to completely offline... online classes makes it difficult to communicate with the course mentor."*
+
+*"Some of the earlier lectures were sort of a one-way monologues. But later the course structure improved and included more hands-on learning."*
+
+*"offline class would be better for interaction between students and the teacher"*
+
+*"More student engaging classes"*
+
+*"More offline sessions than online"*
+
+*"Could be improved in several aspects, i.e it could have used more creative examples and had more interactive sessions."*
+
+*"adding different aspects of writing in research career."*
+
+*"More application of concepts learnt, with feedback, immediately after they are covered in class (2 moderately large take home assignments every week?). This would also reduce the weight on individual assignments, allowing us to make mistakes without heavy consequences and experiment what works with our writing and what does not."*
+
+*"Instructors in person, more writing exercises, and no 3hr classes in the evening (where we listened to the instructor talk a lot more than we wrote)."*
+
+*"The course would be better with face-to-face interactions, as direct engagement with instructors and peers allows for real-time feedback, discussions, and a more interactive learning experience."*
+
+## You have data. What now? Statistical thinking, R programming, and making meaning from data in conservation science, SCCS Bangalore, 2026
+
+Workshop leader, Student Conference on Conservation Science (SCCS), Bangalore, India, 2026
+
+| Question | Mean score (out of 5) | Respondents |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Overall mean score | 4.48 | 11 |
+| The main objectives of the workshop, as described on the website, were covered | 4.55 | 11 |
+| Time was managed well within the workshop | 4.18 | 11 |
+| The instructor(s) was clear and easy to follow | 4.73 | 11 |
+| Material was covered and presented in an organized manner | 4.55 | 11 |
+| Attending the workshop enhanced my understanding of the subject/equipped me with additional skills | 4.36 | 11 |
+| I will recommend this workshop to my friends | 4.55 | 11 |
+
+### Given the topic, was this workshop
+
+| Response | Respondents | Percent |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Too short | 6 | 54.5% |
+| Just right | 5 | 45.5% |
+
+### In your opinion, the material covered was
+
+| Response | Respondents | Percent |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Just right | 10 | 90.9% |
+| Too basic | 1 | 9.1% |
+
+### What aspect of the workshop did you find MOST useful?
+
+*"Interactive elements"*
+
+*"Statisticsl part"*
+
+*"There was a lot of preparation done for the workshop by the instructor as was seen in how the lecture and the hand on were structured . Was able to overcome my fear of R language ."*
+
+*"Relating R language with the english grammar and all the other analogies really helped in understanding the basic part of the codes."*
+
+*"Interaction and the hands on demonstration"*
+
+*"Instructor"*
+
+*"Fun learning experience, not a typical classroom, good instructors"*
+
+*"How to see Statistics as a Non-Statistian"*
+
+*"An intuitive overview of both statistical analysis and r"*
+
+*"The instructors teaching method was quite welcoming and supporting to facilitate better learning"*
+
+*"The statistical thinking part, honestly I wish we had more time to delve into understanding intuitive use or R"*
+
+### What aspects of the workshop could be improved?
+
+*"Timings and reference"*
+
+*"It was too short for the R programming"*
+
+*"Could’ve done a little more hands on and a little more slowly."*
+
+*"Maybe using all a small data set doing simple analysis using the some functions might have helped in understanding the flow of coding more"*
+
+*"It was just right"*
+
+*"more time for handson"*
+
+*"The programme i thought would be more exhaustive"*
+
+*"The Break Times cut a lot out of the workshop"*
+
+*"Some parts were too fast paced and it was like have been better if it could have been ensured that everyone was at the same stage when starting"*
+
+*"If we could have had more time for thr workshop"*
+
+*"It was pretty good as a whole, if anything I wish there was more time to understand more topics"*
+
+### Any additional feedback or comments
+
+*"The followup exercise suggested by the professor will be useful"*
+
+## How, Why and What-next of doing a PhD, SCCS Bangalore, 2021
+
+Workshop organizer, Student Conference on Conservation Science (SCCS), Bangalore, India (virtual), 2021
+
+| Question | Mean score (out of 5) | Respondents |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Overall mean score | 4.73 | 20 |
+| The main objectives of the workshop, as described on the website, were covered | 4.80 | 20 |
+| Time was managed well within the workshop | 4.60 | 20 |
+| The instructor(s) was clear and easy to follow | 4.90 | 20 |
+| Material was covered and presented in an organized manner | 4.75 | 20 |
+| Attending the workshop enhanced my understanding of the subject/equipped me with additional skills | 4.65 | 20 |
+| I will recommend this workshop to my friends | 4.65 | 20 |
+
+### Given the topic, was this workshop
+
+| Response | Respondents | Percent |
+|:------------------------------------------------------------|--------------:|--------------:|
+| The right length | 19 | 95% |
+| Too short | 1 | 5% |
+
+### In your opinion, the material covered was
+
+| Response | Respondents | Percent |
+|:------------------------------------------------------------|--------------:|--------------:|
+| Just right | 18 | 90% |
+| Too advanced | 2 | 10% |
+
+### What aspect of the workshop did you find MOST useful?
+
+*"The challenges of phd scholars were addressed just too practically."*
+
+*"PHD abroad - economics, logistics, etc"*
+
+*"Challenges faced by the panelists during doctorate."*
+
+*"Knowing why one should do a phd and how to balance worklife and personal life"*
+
+*"Honest answers"*
+
+*"Covering the vast array of questions regarding the ins and out of the PhD process and PhD itself."*
+
+*"Gave me clarity about the whole PhD. scene"*
+
+*"Covered boarder aspect"*
+
+*"The honest answers regarding monetary aspects and the journey"*
+
+*"The most useful aspect was when each of the panelists described their challenges and how they overcame it, especially before choosing the profession and while going through the process."*
+
+*"Panelists with different PhD journeys and excellent oratory skills!"*
+
+*"Their experience"*
+
+*"Idealogy"*
+
+*"Everything"*
+
+*"Well sought out line-up and engaging communication."*
+
+*"Helpful for decision making in future study"*
+
+*"The experiences of the panellists and the advices and suggestion given by them in terms of academics, grants and other related topics really was the highlight of this workshop."*
+
+*"Listening to people with all kinds of experiences with PhD"*
+
+*"The panelists thoughts and experiences regarding PhD and the challenges faced"*
+
+*"The various insights of a PhD life and not just the technical stuff."*
+
+### What aspects of the workshop could be improved?
+
+*"It was good"*
+
+*"A little more emphasis for procedure on phd abroad"*
+
+*"It has to be more practical other than personal experiences of panels. I was keen to attend for clarity of choosing topic related to conservation and finding funds/grants for the same."*
+
+*"nil"*
+
+*"nothing as such, the workshop was really helpful and amazing"*
+
+*"Nothing that I could think of."*
+
+*"It got a bit too preachy and repetitive towards the end."*
+
+*"None that I could think of"*
+
+*"More questions could be accomodated (the overall time could be increased)"*
+
+*"The time duration needs to be a little bit more, although you all did manage to cover each and every question asked by the participants."*
+
+*"Half an hour more of the discussion could have been nicer."*
+
+*"nothing i could suggest right now"*
+
+*"Nil"*
+
+*"NIL"*
+
+*"Nothing!! They were much clearer about their goals of expanding this space of workshop by recording it :-)"*
+
+*"Everything is OK"*
+
+*"I don't think so there is any need for any improvement, although it would have been great if there was no time constraint so we could interact with them for longer."*
+
+*"Half an hour or more of the discussion could've reduced the pressure of time on the speakers."*
+
+*"Make it a more detailed workshop: how to start a proposal, what are the necessary information that should be looked at, etc."*
+
+*"Don't think anything needed to change."*
+
+### Any additional feedback or comments
+
+*"Great workshop! Thoroughly enjoyed it"*
+
+*"Please keep this workshop in future sccs conference"*
+
+*"This workshop needs to happen every year. It provided so much clarity and assurance to those who want to do a PhD and also to those who don't but feel obliged to! Thank you for thinking and executing this session perfectly."*
+
+*"My best wishes and only respect for them"*
+
+*"This workshop was more of a career guidance session and I absolutely loved it! My anxiety and worries for future goals with respect to PhD have really become less and more clear! Thank you!"*
+
